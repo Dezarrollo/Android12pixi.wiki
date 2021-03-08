@@ -1,0 +1,1 @@
+_footer. Con android 12 pixi. Com
